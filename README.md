@@ -1,5 +1,6 @@
 # BAISM-CW-4
 Dynamiczna analiza aplikacji Android za pomocą Frida
+
 Cel ćwiczenia
 
 Celem ćwiczenia było poznanie narzędzia Frida oraz sprawdzenie działania aplikacji Android podczas jej uruchomienia.
